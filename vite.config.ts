@@ -4,4 +4,8 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  server: {
+    // Allow access through tunnel/proxy hostnames during development.
+    allowedHosts: true,
+  },
 });

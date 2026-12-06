@@ -8,3 +8,8 @@ coverage/
 !.env.example
 data/
 
+# Local tooling & deploy artifacts
+.vercel/
+gh-cli/
+gh.zip
+cloudflared.exe
